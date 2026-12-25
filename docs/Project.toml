@@ -1,3 +1,9 @@
 [deps]
 Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
 NSTools = "4e4bae47-924a-4939-b629-e45e7b7691fb"
+
+[sources]
+NSTools = {path = ".."}
+
+[compat]
+Documenter = "1.20.0"
